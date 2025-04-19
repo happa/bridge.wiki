@@ -10,5 +10,7 @@ Welcome to the bridge wiki!
   * [パイプライン](CI-CD/Pipeline)
   * [ロールバック](CI-CD/Rollback)
 * 運用ポリシー
-  * [アラート一覧](Operations/Alerts)
+  * [アラー
+[_Sidebar.md](https://github.com/user-attachments/files/19818570/_Sidebar.md)
+ト一覧](Operations/Alerts)
   * [オンコール連絡網](Operations/Oncall)
